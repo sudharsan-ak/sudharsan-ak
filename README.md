@@ -18,7 +18,7 @@ I'm a Full Stack Software Engineer with 6+ years of experience building scalable
 
 My strongest stack is **JavaScript/TypeScript, React, Node.js, MongoDB, PostgreSQL, Meteor.js, AWS Lambda, Docker, and CI/CD tooling**.
 
-I enjoy building tools that solve real workflow problems - especially around automation, job search systems, recruiter discovery, portfolio tooling, and full-stack product development.
+I enjoy building practical tools that solve everyday problems, from developer tools and automation systems to desktop applications, Android apps, and AI-assisted workflows.
 
 ---
 
@@ -62,16 +62,16 @@ I use this section to track active learning, interview preparation, and ongoing 
 
 Currently focused on:
 
-- Job search and recruiter outreach automation
-- Chrome extensions for LinkedIn workflow improvement
-- Full-stack portfolio and project systems
-- Backend systems, automation workflows, and practical AI-assisted developer tools
+- Full-stack applications and backend systems
+- AI-assisted automation and developer tools
+- Android applications and media tools
+- Browser extensions and native desktop utilities
 
 ---
 
 ## GitHub Activity
 
-I actively build and maintain projects around full-stack development, automation, Chrome extensions, recruiter discovery, and AI-assisted developer workflows.
+I actively build and maintain projects across full-stack development, AI automation, developer tooling, Android, and native desktop applications.
 
 Check out my pinned repositories below for the strongest examples of my work.
 
