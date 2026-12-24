@@ -26,13 +26,14 @@ I enjoy building tools that solve real workflow problems - especially around aut
 
 | Project | What it does | Tech |
 |---|---|---|
-| [Haven TV Launcher](https://github.com/sudharsan-ak/haventv-launcher) | Ad-free home screen for Android TV / Google TV with app collections, day/night themes, photo wallpapers, live NBA scores and alerts, Private DNS, and Sony TV controls. Includes an on-device ADB client for one-tap setup and a Cleanup tool that disables bloatware and trackers with full restore. | Kotlin, Jetpack Compose, Android TV, ADB Protocol |
-| [Lighthouse for LinkedIn](https://github.com/sudharsan-ak/lighthouse-for-linkedin) | Chrome extension that finds technical recruiters for a company directly from LinkedIn job/company pages. Includes background scanning, recruiter title filtering, caching, scan queues, history tracking, and bulk import/export. | JavaScript, Chrome Extension, LinkedIn Automation |
-| [Resume Tailoring Workflow](https://github.com/sudharsan-ak/resume-tailoring-workflow) | Privacy-first AI-assisted resume tailoring system that turns a default resume into a role-specific LaTeX PDF. Includes fit scoring, evidence-based bullet rewrites, PDF build checks, recruiter outreach drafts, fresh job search support, and an optional MCP server with headless JD fetching plus local RAG evidence retrieval. | TypeScript, PowerShell, LaTeX, MCP, Local RAG, AI Workflow |
-| [LinkedReach AI](https://github.com/sudharsan-ak/linkedin-reach-ai) | AI-assisted recruiter email discovery tool that generates likely email candidates by combining profile context, domain patterns, search results, and confidence scoring. | JavaScript, AI, Chrome Extension, Manifest V3 |
-| [Personal Portfolio](https://github.com/sudharsan-ak/personal-portfolio) | Personal portfolio website with project showcase, AI assistant, contact form API, and production-style frontend/backend structure. | TypeScript, React, Node.js, AWS Lambda, Supabase |
-| [Job Autopilot](https://github.com/sudharsan-ak/job-autopilot) | Human-in-the-loop job application automation system for collecting roles, preparing application data, and supporting recruiter outreach workflows. | TypeScript, Node.js, Automation |
-
+| [Haven TV Launcher](https://github.com/sudharsan-ak/haventv-launcher) | Ad-free Android TV launcher with customizable themes, app collections, live NBA scores, device controls, and system cleanup tools. | Kotlin, Jetpack Compose, Android TV, ADB |
+| [Resume Tailoring Workflow](https://github.com/sudharsan-ak/resume-tailoring-workflow) | Privacy-first AI workflow for job-fit scoring, evidence-based resume tailoring, PDF generation, and recruiter outreach. | TypeScript, Python, LaTeX, MCP, RAG |
+| [Lighthouse for LinkedIn](https://github.com/sudharsan-ak/lighthouse-for-linkedin) | Chrome extension for recruiter discovery, background scanning, job description extraction, and AI-assisted application responses. | JavaScript, Chrome Extension, Manifest V3 |
+| [Pullbox](https://github.com/sudharsan-ak/pullbox) | Android browser and download manager with media detection, quality selection, resumable downloads, and torrent support, built on XDM's open-source core. | Android SDK, XDM, Gradle |
+| [TabNest](https://github.com/sudharsan-ak/TabNest) | VS Code extension with browser-style tab grouping, saved collections, and persistent workspace restoration. | TypeScript, VS Code Extension API |
+| [Prism Video Player](https://github.com/sudharsan-ak/prism-video-player) | Native Windows video player with playback controls, media trimming, editing, and export capabilities. | C++17, Qt6, QML, libmpv |
+| [Explorer Tab Groups](https://github.com/sudharsan-ak/explorer-tab-groups) | Windows File Explorer mod with collapsible tab groups, saved collections, and persistent group restoration. | C++, Win32, Windhawk |
+| [Explorer Tab History](https://github.com/sudharsan-ak/explorer-tab-history) | Windows File Explorer mod that restores closed tabs, windows, and previous browsing sessions. | C++, Win32, Windhawk |
 ---
 
 ## Active Practice & Contributions
